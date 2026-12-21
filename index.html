@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10131c">
+<link rel="manifest" href="manifest.json">
+<title>OSAMA AI STUDIO</title>
+<style>
+:root{--bg:#0b0e14;--panel:#151a25;--panel2:#1c2331;--line:#2b3445;--txt:#f4f6fb;--muted:#aab4c5;--accent:#ff6a2a;--accent2:#ffb15c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#20283b 0,transparent 34%),var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:22px 18px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b0e14ed;backdrop-filter:blur(12px);z-index:3}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#ffbd69);display:grid;place-items:center;color:#17110d;font-weight:900;font-size:20px}.brand h1{font-size:19px;margin:0}.brand p{margin:3px 0 0;color:var(--muted);font-size:12px}
+main{max-width:980px;margin:auto;padding:18px}.welcome{padding:22px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,#242b3b,#151a25 70%);margin-bottom:18px}.welcome h2{margin:0 0 8px;font-size:23px}.welcome p{color:var(--muted);line-height:1.7;margin:0}.tag{display:inline-block;color:#ffd0ad;background:#61321f66;border:1px solid #96502f;padding:5px 10px;border-radius:30px;font-size:11px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:17px;text-align:right;color:var(--txt);min-height:125px;cursor:pointer}.tile:active{transform:scale(.985)}.tile .ico{font-size:25px}.tile b{display:block;margin:8px 0 4px;font-size:15px}.tile small{color:var(--muted);line-height:1.5}
+.section{margin-top:24px}.section h3{font-size:16px;margin:0 0 12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
+label{display:block;font-size:13px;color:var(--muted);margin:12px 0 7px}input,textarea,select{width:100%;background:#0e131d;color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit}textarea{min-height:105px;resize:vertical}
+button,.btn{border:0;border-radius:12px;background:linear-gradient(110deg,var(--accent),var(--accent2));color:#1b130e;padding:12px 16px;font-weight:800;font:inherit;cursor:pointer}.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--txt)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.note{font-size:12px;color:var(--muted);line-height:1.7}.status{padding:10px 12px;border-radius:12px;background:#17291f;color:#a9e8bf;font-size:12px;margin-top:12px}
+.list{display:grid;gap:8px}.item{padding:12px;border:1px solid var(--line);border-radius:12px;background:#101620;display:flex;justify-content:space-between;gap:10px;align-items:center}.item span{font-size:13px}.item button{padding:7px 10px;font-size:12px}
+nav{display:flex;gap:8px;overflow:auto;padding:12px 18px;border-bottom:1px solid var(--line)}nav button{white-space:nowrap;padding:9px 13px;font-size:12px}.hidden{display:none}
+footer{text-align:center;color:#778397;font-size:11px;padding:25px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}main{padding:28px}.welcome{padding:30px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">OS</div><div><h1>OSAMA AI STUDIO</h1><p>استوديو صناعة المحتوى والدراما بالذكاء الاصطناعي</p></div></div></header>
+<nav>
+<button class="secondary" onclick="show('home')">الرئيسية</button>
+<button class="secondary" onclick="show('script')">السيناريو</button>
+<button class="secondary" onclick="show('characters')">الشخصيات</button>
+<button class="secondary" onclick="show('projects')">مشاريعي</button>
+<button class="secondary" onclick="show('settings')">الإعدادات</button>
+</nav>
+<main>
+<section id="home">
+<div class="welcome"><span class="tag">الإصدار التجريبي 0.1</span><h2>أهلاً بك في استوديو أسامة</h2><p>مكان واحد لتنظيم فكرتك، كتابة السيناريو، حفظ الشخصيات، وتجهيز مشاهد الصور والفيديو والصوت. محركات التوليد سيتم ربطها على مراحل.</p></div>
+<div class="grid">
+<button class="tile" onclick="show('script')"><span class="ico">✍️</span><b>كاتب السيناريو</b><small>اكتب الفكرة وقسّمها إلى حلقات ومشاهد.</small></button>
+<button class="tile" onclick="show('characters')"><span class="ico">🧑‍🎤</span><b>استوديو الشخصيات</b><small>احفظ أسماء الشخصيات ووصفها وصورها المرجعية.</small></button>
+<button class="tile" onclick="show('projects')"><span class="ico">🎬</span><b>مشاريعي</b><small>احتفظ بأفكارك ومشاهدك على جهازك.</small></button>
+<button class="tile" onclick="show('video')"><span class="ico">🎞️</span><b>تجهيز الفيديو</b><small>حضّر وصف المشهد ونوع التحويل المطلوب.</small></button>
+<button class="tile" onclick="show('voice')"><span class="ico">🎙️</span><b>استوديو الصوت</b><small>جهّز نص الحوار وملاحظات الأداء الصوتي.</small></button>
+<button class="tile" onclick="show('settings')"><span class="ico">⚙️</span><b>الإعدادات</b><small>إدارة بياناتك وخيارات المنصة.</small></button>
+</div>
+<div class="section"><h3>خريطة التطوير</h3><div class="card note">المرحلة 1: واجهة المشروع وحفظ البيانات محليًا.<br>المرحلة 2: ربط إنشاء الصور وتعديلها.<br>المرحلة 3: ربط محركات صورة/نص إلى فيديو.<br>المرحلة 4: الصوت والمزامنة والمونتاج.<br>المرحلة 5: تثبيت التطبيق وتحسين الأمان والنسخ الاحتياطي.</div></div>
+</section>
+<section id="script" class="hidden"><h2>✍️ كاتب السيناريو</h2><div class="card"><label>اسم المشروع أو المسلسل</label><input id="sProject" placeholder="مثال: أسامة حبيب"><label>عنوان الحلقة</label><input id="sTitle" placeholder="الحلقة الأولى"><label>الفكرة والسيناريو</label><textarea id="sText" placeholder="اكتب الفكرة أو الحوار هنا..."></textarea><div class="actions"><button onclick="saveScript()">حفظ السيناريو</button><button class="secondary" onclick="copyText('sText')">نسخ النص</button></div><p class="note">الحفظ يتم داخل متصفحك على نفس الجهاز. لا تضع كلمات مرور أو بيانات حساسة هنا.</p></div></section>
+<section id="characters" class="hidden"><h2>🧑‍🎤 استوديو الشخصيات</h2><div class="card"><label>اسم الشخصية</label><input id="cName" placeholder="مثال: نور"><label>وصف الشكل والملابس والصوت</label><textarea id="cDesc" placeholder="وصف ثابت للشخصية لاستخدامه في المشاهد..."></textarea><label>صورة مرجعية (اختياري)</label><input id="cImage" type="file" accept="image/*"><div class="actions"><button onclick="saveCharacter()">حفظ الشخصية</button></div></div><div id="characterList" class="list"></div></section>
+<section id="projects" class="hidden"><h2>🎬 مشاريعي المحفوظة</h2><div class="card"><p class="note">البيانات المحفوظة على هذا المتصفح تظهر هنا. استخدم تصدير نسخة احتياطية للاحتفاظ بها.</p><div id="projectList" class="list"></div><div class="actions"><button class="secondary" onclick="exportData()">تصدير نسخة احتياطية</button><button class="secondary" onclick="document.getElementById('importFile').click()">استيراد نسخة</button><input id="importFile" type="file" accept="application/json" hidden onchange="importData(event)"></div></div></section>
+<section id="video" class="hidden"><h2>🎞️ تجهيز مشهد فيديو</h2><div class="card"><label>وصف المشهد</label><textarea id="vPrompt" placeholder="مثال: لقطة سينمائية قريبة، نور تنظر إلى الكاميرا ثم تبتسم..."></textarea><label>نوع المهمة</label><select id="vType"><option>صورة إلى فيديو</option><option>نص إلى فيديو</option><option>تحريك صورة / تعبير وجه</option><option>توسيع أو تعديل فيديو</option></select><label>المدة المستهدفة</label><select id="vDuration"><option>5 ثوانٍ</option><option>10 ثوانٍ</option><option>15 ثانية</option></select><div class="actions"><button onclick="saveScene()">حفظ المشهد في مشاريعي</button></div><div class="status">محرك توليد الفيديو غير موصول بعد. لن يبدأ أي توليد أو تُستهلك أرصدة من هذه الشاشة.</div></div></section>
+<section id="voice" class="hidden"><h2>🎙️ استوديو الصوت</h2><div class="card"><label>اسم الشخصية</label><input id="voiceName" placeholder="اسم الشخصية"><label>الحوار</label><textarea id="voiceText" placeholder="اكتب الحوار باللهجة المصرية..."></textarea><label>ملاحظات الأداء</label><input id="voiceStyle" placeholder="هادئ، حزين، غاضب، طبيعي..."><div class="actions"><button onclick="saveVoice()">حفظ نص الصوت</button><button class="secondary" onclick="copyText('voiceText')">نسخ الحوار</button></div><p class="note">توليد الصوت الفعلي وربطه بالشخصيات سيضاف في مرحلة لاحقة.</p></div></section>
+<section id="settings" class="hidden"><h2>⚙️ الإعدادات</h2><div class="card"><p class="note">الإصدار الحالي نموذج أولي يعمل داخل المتصفح. ملفاتك تبقى على جهازك ما لم تصدّرها أو تشاركها.</p><button class="secondary" onclick="clearData()">مسح بيانات التطبيق من هذا المتصفح</button></div></section>
+</main>
+<footer>OSAMA AI STUDIO · Built for personal creative workflows</footer>
+<script>
+const $=id=>document.getElementById(id);
+function data(){try{return JSON.parse(localStorage.getItem('osamaStudio')||'{"scripts":[],"characters":[],"scenes":[],"voices":[]}')}catch(e){return {scripts:[],characters:[],scenes:[],voices:[]}}}
+function put(d){localStorage.setItem('osamaStudio',JSON.stringify(d));render()}
+function show(id){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));$(id).classList.remove('hidden');render();window.scrollTo(0,0)}
+function saveScript(){let d=data();d.scripts.unshift({project:$('sProject').value,title:$('sTitle').value,text:$('sText').value,date:new Date().toLocaleString('ar-EG')});put(d);alert('تم حفظ السيناريو على هذا الجهاز')}
+function saveCharacter(){let f=$('cImage').files[0];let d=data();let add=img=>{d.characters.unshift({name:$('cName').value,desc:$('cDesc').value,image:img||'',date:new Date().toLocaleString('ar-EG')});put(d);$('cName').value='';$('cDesc').value='';$('cImage').value='';alert('تم حفظ الشخصية')};if(f){let r=new FileReader();r.onload=()=>add(r.result);r.readAsDataURL(f)}else add('')}
+function saveScene(){let d=data();d.scenes.unshift({prompt:$('vPrompt').value,type:$('vType').value,duration:$('vDuration').value,date:new Date().toLocaleString('ar-EG')});put(d);alert('تم حفظ المشهد')}
+function saveVoice(){let d=data();d.voices.unshift({name:$('voiceName').value,text:$('voiceText').value,style:$('voiceStyle').value,date:new Date().toLocaleString('ar-EG')});put(d);alert('تم حفظ نص الصوت')}
+function copyText(id){$(id).select();document.execCommand('copy');alert('تم النسخ')}
+function render(){let d=data();$('characterList').innerHTML=d.characters.map((c,i)=>`<div class="item">${c.image?`<img src="${c.image}" style="width:48px;height:48px;object-fit:cover;border-radius:9px">`:''}<span><b>${esc(c.name)}</b><br><small>${esc(c.desc).slice(0,90)}</small></span><button class="secondary" onclick="del('characters',${i})">حذف</button></div>`).join('')||'<p class="note">لا توجد شخصيات محفوظة بعد.</p>';$('projectList').innerHTML=[...d.scripts.map(x=>({kind:'سيناريو',name:x.project+' — '+x.title,body:x.text})),...d.scenes.map(x=>({kind:'مشهد',name:x.type,body:x.prompt})),...d.voices.map(x=>({kind:'حوار صوتي',name:x.name,body:x.text}))].map(x=>`<div class="item"><span><b>${esc(x.kind)}: ${esc(x.name)}</b><br><small>${esc(x.body).slice(0,100)}</small></span></div>`).join('')||'<p class="note">لا توجد عناصر محفوظة بعد.</p>'}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function del(k,i){let d=data();d[k].splice(i,1);put(d)}
+function exportData(){let b=new Blob([JSON.stringify(data(),null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='osama-ai-studio-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{put(JSON.parse(r.result));alert('تم الاستيراد')}catch(x){alert('ملف غير صالح')}};r.readAsText(f)}
+function clearData(){if(confirm('متأكد من مسح كل بيانات هذا التطبيق من هذا المتصفح؟')){localStorage.removeItem('osamaStudio');render()}}
+render();
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js');
+</script>
+</body></html>

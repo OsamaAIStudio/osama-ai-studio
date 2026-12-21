@@ -1,0 +1,11 @@
+{
+  "name": "OSAMA AI STUDIO",
+  "short_name": "OSAMA STUDIO",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0e14",
+  "theme_color": "#10131c",
+  "description": "استوديو أسامة لصناعة المحتوى والدراما بالذكاء الاصطناعي"
+}
